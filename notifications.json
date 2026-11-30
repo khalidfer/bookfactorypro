@@ -1,22 +1,76 @@
 {
   "notifications": [
     {
+      "id": "notif_008",
+      "date": "2026-11-30",
+      "type": "WELCOME",
+      "title": "Welcome YouTube Community to Book Factory Pro!",
+      "message": "Thank you for joining us from YouTube! Your support drives every update. Explore the desktop publishing studio and 9-marketplace KDP research tools, and follow our channel for tutorials and niche walkthroughs.",
+      "action_label": "YouTube Channel",
+      "action_url": "https://www.youtube.com/@BOOKFACTORYPRO"
+    },
+    {
+      "id": "notif_007",
+      "date": "2026-11-30",
+      "type": "UPDATE",
+      "title": "Book Factory Pro v1.1.0 Is Now Available",
+      "message": "Upgrade to v1.1.0 for our refined Obsidian & Emerald DTP interface, faster parallel scraping, persistent session restore, and seamless in-place Windows installation.",
+      "action_label": "Download v1.1.0",
+      "action_url": "https://github.com/khalidfer/bookfactorypro/releases/latest"
+    },
+    {
+      "id": "notif_006",
+      "date": "2026-11-30",
+      "type": "FEATURE",
+      "title": "New: 9-Marketplace International Research Engine",
+      "message": "Niche Research, Keyword Search, Reverse ASIN Spy, Author Tracker, and Book Archive now support localized parsing, currencies (€, £, ¥, $), and autocomplete across US, UK, DE, FR, ES, IT, CA, AU, and JP.",
+      "action_label": "Explore Tools",
+      "action_url": "https://khalidfer.github.io/bookfactorypro/#suite"
+    },
+    {
+      "id": "notif_005",
+      "date": "2026-11-30",
+      "type": "FEATURE",
+      "title": "86+ Native-Language Seasonal Niches Added",
+      "message": "Calendar Niches now features 86 authentic seasonal events and niche ideas written in French, German, Spanish, Italian, Japanese, and English with Prime Window countdown alerts.",
+      "action_label": "View Calendar",
+      "action_url": "https://khalidfer.github.io/bookfactorypro/#suite"
+    },
+    {
+      "id": "notif_004",
+      "date": "2026-11-30",
+      "type": "FEATURE",
+      "title": "Upgraded Trademark & Live USPTO Verification",
+      "message": "Screen titles, pen names, and backend keywords against KDP Class 16 trademarks using whole-word boundary matching, competitor brand guards, and live USPTO verification.",
+      "action_label": "Release Notes",
+      "action_url": "https://khalidfer.github.io/bookfactorypro/#release"
+    },
+    {
+      "id": "notif_003",
+      "date": "2026-11-30",
+      "type": "FEATURE",
+      "title": "Title Gap Detection & 7-Slot Backend Packer",
+      "message": "Spot high-opportunity Title Gaps in Reverse ASIN Spy, check exact phrase byte lengths, isolate competitor brand names, and auto-pack your 7 KDP backend keyword slots.",
+      "action_label": "See Features",
+      "action_url": "https://khalidfer.github.io/bookfactorypro/#suite"
+    },
+    {
       "id": "notif_002",
-      "date": "2026-11-17",
+      "date": "2026-11-30",
       "type": "NEW_CONTENT",
-      "title": "New KDP Interiors Pack Coming Soon!",
-      "message": "We are preparing 30+ brand new Bold & Easy Coloring Pages, Mazes, and Activity Book interiors. Stay tuned for the upcoming release!",
-      "action_label": "Visit Blog & Tools",
-      "action_url": "https://khalidfer.blogspot.com"
+      "title": "500+ Interior Layouts, Puzzles & 300 DPI Cover Studio",
+      "message": "Combine 500+ interior templates with Sudoku, Maze, and Math generators, design full-wrap covers with automatic spine calculation, and localize manuscripts for EU storefronts.",
+      "action_label": "Official Website",
+      "action_url": "https://khalidfer.github.io/bookfactorypro/"
     },
     {
       "id": "notif_001",
-      "date": "2026-11-17",
+      "date": "2026-11-30",
       "type": "WELCOME",
-      "title": "Welcome to KDP Book Factory Pro v1.0.0",
-      "message": "Thank you for activating KDP Book Factory Pro! Check this notification center anytime for new KDP interiors, tips, and software updates.",
-      "action_label": "YouTube Channel",
-      "action_url": "https://www.youtube.com/c/KhalidFer"
+      "title": "Welcome to Book Factory Pro v1.1.0",
+      "message": "Thank you for activating Book Factory Pro! Check this notification center anytime for new KDP interior templates, market updates, and software releases.",
+      "action_label": "Follow on X",
+      "action_url": "https://x.com/bookfactorypro"
     }
   ]
 }
