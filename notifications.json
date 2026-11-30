@@ -1,6 +1,15 @@
 {
   "notifications": [
     {
+      "id": "notif_009",
+      "date": "2026-11-30",
+      "type": "WELCOME",
+      "title": "Follow Book Factory Pro on Instagram!",
+      "message": "We are active on Instagram! Follow @bookfactorypro for daily KDP publishing tips, interior design previews, quick tutorials, and community updates.",
+      "action_label": "Follow on Instagram",
+      "action_url": "https://www.instagram.com/bookfactorypro"
+    },
+    {
       "id": "notif_008",
       "date": "2026-11-30",
       "type": "WELCOME",
