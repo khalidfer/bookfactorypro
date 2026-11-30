@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Book Factory Pro — Desktop Publishing & Market Intelligence Suite for Amazon KDP</title>
-  <meta name="description" content="Native Windows desktop publishing studio, interior generator, 300 DPI cover designer, and 9-marketplace KDP research suite. Fast, local-first, and print-ready." />
+  <title>Book Factory Pro — Desktop Publishing &amp; KDP Research Suite</title>
+  <meta name="description" content="Windows desktop publishing studio, interior template library, 300 DPI full-wrap cover designer, and 9-marketplace Amazon KDP research suite." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D0D10' stroke='%2327272A' stroke-width='3'/%3E%3Cpath d='M13 18c0-2.2 1.8-4 4-4h10c2.8 0 5 2.2 5 5v28c-1.5-1.8-3.5-2.5-6-2.5H17c-2.2 0-4-1.8-4-4V18z' fill='%2310B981'/%3E%3Cpath d='M51 18c0-2.2-1.8-4-4-4H37c-2.8 0-5 2.2-5 5v28c1.5-1.8 3.5-2.5 6-2.5h9c2.2 0 4-1.8 4-4V18z' fill='%23F4F4F5'/%3E%3Crect x='17' y='20' width='10' height='2.6' rx='1.3' fill='%23065F46'/%3E%3Crect x='17' y='25.5' width='8' height='2.6' rx='1.3' fill='%23065F46'/%3E%3Crect x='17' y='31' width='9.5' height='2.6' rx='1.3' fill='%23065F46'/%3E%3Crect x='37' y='20' width='10' height='2.6' rx='1.3' fill='%2310B981'/%3E%3Crect x='37' y='25.5' width='10' height='2.6' rx='1.3' fill='%2318181B'/%3E%3Crect x='37' y='31' width='7.5' height='2.6' rx='1.3' fill='%2318181B'/%3E%3Crect x='37' y='36.5' width='9' height='2.6' rx='1.3' fill='%2318181B'/%3E%3Cpath d='M16 49.5h12.5L32 53l3.5-3.5H48' stroke='%2310B981' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -40,7 +41,7 @@
 
     body {
       background-color: var(--bg-canvas);
-      line-height: 1.6;
+      line-height: 1.55;
       overflow-x: hidden;
     }
 
@@ -53,20 +54,19 @@
       text-decoration: none;
     }
 
-    /* Container */
     .container {
-      max-width: 1240px;
+      max-width: 1220px;
       margin: 0 auto;
       padding: 0 24px;
     }
 
-    /* Navigation Bar */
+    /* Topbar */
     header.topbar {
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(9, 9, 11, 0.92);
-      backdrop-filter: blur(10px);
+      background: rgba(9, 9, 11, 0.94);
+      backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border-subtle);
     }
 
@@ -74,7 +74,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 60px;
+      height: 58px;
       gap: 16px;
     }
 
@@ -87,16 +87,6 @@
       letter-spacing: -0.01em;
     }
 
-    .brand-icon {
-      width: 26px;
-      height: 26px;
-      border-radius: 6px;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-hairline);
-      display: grid;
-      place-items: center;
-    }
-
     .version-tag {
       font-family: 'JetBrains Mono', monospace;
       font-size: 11px;
@@ -104,14 +94,14 @@
       color: var(--emerald);
       background: var(--emerald-subtle);
       border: 1px solid rgba(16, 185, 129, 0.28);
-      padding: 2px 7px;
+      padding: 1px 7px;
       border-radius: 4px;
     }
 
     nav.nav-links {
       display: flex;
       align-items: center;
-      gap: 26px;
+      gap: 24px;
       font-size: 13.5px;
       color: var(--text-secondary);
     }
@@ -123,7 +113,7 @@
     .nav-actions {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
     }
 
     /* Buttons */
@@ -134,7 +124,7 @@
       gap: 8px;
       font-size: 13.5px;
       font-weight: 500;
-      padding: 8px 16px;
+      padding: 8px 15px;
       border-radius: 6px;
       border: 1px solid var(--border-hairline);
       background: var(--bg-surface);
@@ -165,15 +155,15 @@
       font-size: 12.5px;
     }
 
-    /* Hero Section */
+    /* Hero */
     .hero {
-      padding: 64px 0 56px;
+      padding: 56px 0 52px;
       border-bottom: 1px solid var(--border-subtle);
     }
 
     .hero-header {
-      max-width: 780px;
-      margin: 0 auto 40px;
+      max-width: 740px;
+      margin: 0 auto 36px;
       text-align: center;
     }
 
@@ -186,9 +176,9 @@
       color: var(--text-secondary);
       background: var(--bg-surface);
       border: 1px solid var(--border-hairline);
-      padding: 5px 12px;
+      padding: 4px 12px;
       border-radius: 5px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .status-dot {
@@ -199,12 +189,11 @@
     }
 
     .hero h1 {
-      font-size: clamp(32px, 4.4vw, 48px);
+      font-size: clamp(30px, 4.2vw, 44px);
       font-weight: 700;
-      line-height: 1.14;
+      line-height: 1.15;
       letter-spacing: -0.03em;
-      color: var(--text-primary);
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .hero h1 span {
@@ -212,11 +201,10 @@
     }
 
     .hero p.lead {
-      font-size: 16.5px;
+      font-size: 15.5px;
       color: var(--text-secondary);
-      max-width: 650px;
-      margin: 0 auto 28px;
-      line-height: 1.65;
+      max-width: 620px;
+      margin: 0 auto 24px;
     }
 
     .hero-cta-group {
@@ -224,7 +212,7 @@
       align-items: center;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 10px;
     }
 
     .hero-subnote {
@@ -234,7 +222,7 @@
       color: var(--text-muted);
     }
 
-    /* Hero Interactive Showcase Frame */
+    /* Main Screenshot Showcase */
     .showcase-window {
       background: var(--bg-surface);
       border: 1px solid var(--border-hairline);
@@ -247,8 +235,8 @@
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 12px;
-      padding: 10px 14px;
+      gap: 10px;
+      padding: 9px 14px;
       background: #0E0E11;
       border-bottom: 1px solid var(--border-hairline);
     }
@@ -291,7 +279,6 @@
     }
 
     .screenshot-stage {
-      position: relative;
       background: #09090B;
       cursor: zoom-in;
     }
@@ -300,34 +287,33 @@
       display: block;
       width: 100%;
       height: auto;
-      max-height: 680px;
-      object-fit: cover;
-      object-position: top;
     }
 
     .stage-caption {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 10px 16px;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 9px 16px;
       background: var(--bg-surface);
       border-top: 1px solid var(--border-subtle);
       font-size: 12.5px;
       color: var(--text-secondary);
     }
 
-    /* Key Specs Strip (Unified Hairline Grid) */
+    /* Specs Strip */
     .specs-strip {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       background: var(--bg-surface);
       border: 1px solid var(--border-hairline);
       border-radius: 6px;
-      margin-top: 24px;
+      margin-top: 20px;
     }
 
     .spec-cell {
-      padding: 16px 20px;
+      padding: 15px 18px;
       border-right: 1px solid var(--border-subtle);
     }
 
@@ -341,11 +327,11 @@
       text-transform: uppercase;
       letter-spacing: 0.05em;
       color: var(--text-muted);
-      margin-bottom: 4px;
+      margin-bottom: 3px;
     }
 
     .spec-value {
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 600;
       color: var(--text-primary);
     }
@@ -354,9 +340,9 @@
       color: var(--emerald);
     }
 
-    /* Section Layout */
+    /* Sections */
     section.block {
-      padding: 68px 0;
+      padding: 60px 0;
       border-bottom: 1px solid var(--border-subtle);
     }
 
@@ -366,52 +352,59 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 16px;
-      margin-bottom: 32px;
+      margin-bottom: 26px;
     }
 
     .section-kicker {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 11.5px;
+      font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--emerald);
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
 
     .section-head h2 {
-      font-size: 26px;
+      font-size: 24px;
       font-weight: 700;
       letter-spacing: -0.02em;
     }
 
     .section-head p {
       color: var(--text-secondary);
-      font-size: 14.5px;
-      max-width: 560px;
+      font-size: 14px;
+      max-width: 520px;
     }
 
-    /* Segmented Suite Tabs */
+    /* Suite Controls Bar */
+    .suite-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
     .suite-tabs {
       display: inline-flex;
       flex-wrap: wrap;
       background: var(--bg-surface);
       border: 1px solid var(--border-hairline);
       border-radius: 6px;
-      padding: 4px;
-      gap: 4px;
-      margin-bottom: 28px;
+      padding: 3px;
+      gap: 3px;
     }
 
     .suite-tab-btn {
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 500;
       color: var(--text-secondary);
       background: transparent;
       border: none;
-      padding: 8px 16px;
+      padding: 7px 13px;
       border-radius: 4px;
       cursor: pointer;
-      transition: all 0.15s ease;
     }
 
     .suite-tab-btn:hover {
@@ -424,19 +417,30 @@
       box-shadow: inset 0 0 0 1px var(--border-hairline);
     }
 
-    .suite-panel {
-      display: none;
+    .tool-search {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      color: var(--text-primary);
+      font-size: 13px;
+      padding: 8px 12px;
+      border-radius: 6px;
+      min-width: 250px;
+      outline: none;
     }
 
-    .suite-panel.active {
-      display: block;
+    .tool-search::placeholder {
+      color: var(--text-muted);
     }
 
-    /* Tool Gallery Grid (Clean Hairline Architecture) */
+    .tool-search:focus {
+      border-color: var(--emerald);
+    }
+
+    /* Tools Grid */
     .tools-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
+      gap: 18px;
     }
 
     .tool-item {
@@ -446,6 +450,10 @@
       overflow: hidden;
       display: flex;
       flex-direction: column;
+    }
+
+    .tool-item.hidden {
+      display: none;
     }
 
     .tool-shot {
@@ -462,11 +470,11 @@
       height: 100%;
       object-fit: cover;
       object-position: top left;
-      transition: transform 0.25s ease;
+      transition: transform 0.2s ease;
     }
 
     .tool-item:hover .tool-shot img {
-      transform: scale(1.015);
+      transform: scale(1.012);
     }
 
     .zoom-hint {
@@ -476,9 +484,9 @@
       font-family: 'JetBrains Mono', monospace;
       font-size: 11px;
       color: var(--text-primary);
-      background: rgba(9, 9, 11, 0.85);
+      background: rgba(9, 9, 11, 0.88);
       border: 1px solid var(--border-hairline);
-      padding: 3px 8px;
+      padding: 2px 8px;
       border-radius: 4px;
       opacity: 0;
       transition: opacity 0.15s ease;
@@ -489,12 +497,12 @@
     }
 
     .tool-body {
-      padding: 18px 20px;
+      padding: 16px 18px;
       flex: 1;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
     }
 
     .tool-top {
@@ -502,13 +510,12 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
 
     .tool-body h3 {
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 600;
-      color: var(--text-primary);
     }
 
     .tool-tag {
@@ -517,7 +524,7 @@
       color: var(--text-secondary);
       background: var(--bg-elevated);
       border: 1px solid var(--border-hairline);
-      padding: 2px 8px;
+      padding: 2px 7px;
       border-radius: 4px;
       white-space: nowrap;
     }
@@ -525,17 +532,16 @@
     .tool-body p {
       font-size: 13.5px;
       color: var(--text-secondary);
-      line-height: 1.55;
     }
 
     .tool-specs {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      padding-top: 10px;
+      gap: 10px;
+      padding-top: 9px;
       border-top: 1px solid var(--border-subtle);
       font-family: 'JetBrains Mono', monospace;
-      font-size: 11.5px;
+      font-size: 11px;
       color: var(--text-muted);
     }
 
@@ -544,7 +550,7 @@
       color: var(--emerald);
     }
 
-    /* Workflow Steps (Flat 4-Column Hairline Grid) */
+    /* Workflow */
     .workflow-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -554,7 +560,7 @@
     }
 
     .step-cell {
-      padding: 22px 20px;
+      padding: 20px 18px;
       border-right: 1px solid var(--border-subtle);
     }
 
@@ -564,39 +570,38 @@
 
     .step-num {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--emerald);
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .step-cell h4 {
-      font-size: 15px;
+      font-size: 14.5px;
       font-weight: 600;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
     .step-cell p {
       font-size: 13px;
       color: var(--text-secondary);
-      line-height: 1.55;
     }
 
-    /* Release Notes & System Specs */
+    /* Split Panels */
     .two-col-split {
       display: grid;
       grid-template-columns: 1.2fr 1fr;
-      gap: 24px;
+      gap: 20px;
     }
 
     .panel-box {
       background: var(--bg-surface);
       border: 1px solid var(--border-hairline);
       border-radius: 6px;
-      padding: 22px 24px;
+      padding: 20px 22px;
     }
 
     .panel-box h3 {
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 600;
       margin-bottom: 14px;
       display: flex;
@@ -608,13 +613,13 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 9px;
       font-size: 13.5px;
       color: var(--text-secondary);
     }
 
     .changelog-list li {
-      padding-left: 16px;
+      padding-left: 15px;
       position: relative;
     }
 
@@ -622,9 +627,9 @@
       content: "";
       position: absolute;
       left: 0;
-      top: 9px;
-      width: 6px;
-      height: 6px;
+      top: 8px;
+      width: 5px;
+      height: 5px;
       border-radius: 50%;
       background: var(--emerald);
     }
@@ -641,7 +646,7 @@
     }
 
     .kv-table td {
-      padding: 9px 0;
+      padding: 8px 0;
       border-bottom: 1px solid var(--border-subtle);
     }
 
@@ -651,7 +656,7 @@
 
     .kv-table td:first-child {
       color: var(--text-muted);
-      width: 42%;
+      width: 44%;
     }
 
     .kv-table td:last-child {
@@ -661,7 +666,7 @@
       text-align: right;
     }
 
-    /* FAQ Accordion */
+    /* Activation & FAQ */
     .faq-list {
       border: 1px solid var(--border-hairline);
       border-radius: 6px;
@@ -678,8 +683,8 @@
 
     details.faq-item summary {
       list-style: none;
-      padding: 16px 20px;
-      font-size: 14.5px;
+      padding: 15px 18px;
+      font-size: 14px;
       font-weight: 500;
       cursor: pointer;
       display: flex;
@@ -695,7 +700,7 @@
     details.faq-item summary::after {
       content: "+";
       font-family: 'JetBrains Mono', monospace;
-      font-size: 16px;
+      font-size: 15px;
       color: var(--text-muted);
     }
 
@@ -705,15 +710,52 @@
     }
 
     details.faq-item p {
-      padding: 0 20px 18px;
+      padding: 0 18px 16px;
       font-size: 13.5px;
       color: var(--text-secondary);
-      line-height: 1.6;
+    }
+
+    /* Social Channels Strip */
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      border: 1px solid var(--border-hairline);
+      border-radius: 6px;
+      background: var(--bg-surface);
+      margin-bottom: 24px;
+    }
+
+    .social-card {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 12px;
+      border-right: 1px solid var(--border-subtle);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .social-card:last-child {
+      border-right: none;
+    }
+
+    .social-card:hover {
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+    }
+
+    .social-card svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
     }
 
     /* Footer */
     footer {
-      padding: 36px 0;
+      padding: 36px 0 42px;
       font-size: 13px;
       color: var(--text-muted);
     }
@@ -723,28 +765,19 @@
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 16px;
+      gap: 12px;
     }
 
-    .footer-links {
-      display: flex;
-      gap: 20px;
-    }
-
-    .footer-links a:hover {
-      color: var(--text-primary);
-    }
-
-    /* Lightbox Modal */
+    /* Lightbox */
     .lightbox {
       position: fixed;
       inset: 0;
       z-index: 100;
-      background: rgba(5, 5, 7, 0.92);
+      background: rgba(5, 5, 7, 0.93);
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 24px;
+      padding: 20px;
     }
 
     .lightbox.open {
@@ -766,7 +799,7 @@
       justify-content: space-between;
       padding: 10px 16px;
       border-bottom: 1px solid var(--border-hairline);
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--text-primary);
     }
 
@@ -775,14 +808,14 @@
       border: 1px solid var(--border-hairline);
       color: var(--text-primary);
       font-family: 'JetBrains Mono', monospace;
-      font-size: 12px;
+      font-size: 11.5px;
       padding: 4px 10px;
       border-radius: 4px;
       cursor: pointer;
     }
 
     .lightbox-img-wrap {
-      max-height: 82vh;
+      max-height: 84vh;
       overflow: auto;
       background: #09090B;
     }
@@ -802,6 +835,15 @@
       .specs-strip,
       .workflow-grid {
         grid-template-columns: repeat(2, 1fr);
+      }
+      .social-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .social-card:nth-child(3) {
+        border-right: none;
+      }
+      .social-card:nth-child(-n+3) {
+        border-bottom: 1px solid var(--border-subtle);
       }
       .spec-cell:nth-child(2),
       .step-cell:nth-child(2) {
@@ -823,6 +865,9 @@
       .workflow-grid {
         grid-template-columns: 1fr;
       }
+      .social-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
       .spec-cell,
       .step-cell {
         border-right: none;
@@ -832,65 +877,75 @@
       .step-cell:last-child {
         border-bottom: none;
       }
+      .tool-search {
+        width: 100%;
+      }
     }
   </style>
 </head>
 <body>
 
-  <!-- Top Navigation -->
+  <!-- Navigation -->
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="#" class="brand">
-        <span class="brand-icon" aria-hidden="true">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
-            <rect x="3" y="4" width="8" height="16" rx="1.5" fill="#10B981" />
-            <rect x="13" y="4" width="8" height="16" rx="1.5" fill="#F4F4F5" />
-          </svg>
-        </span>
+        <svg width="26" height="26" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#121215" stroke="#27272A" stroke-width="2.5"/>
+          <path d="M13 18c0-2.2 1.8-4 4-4h10c2.8 0 5 2.2 5 5v28c-1.5-1.8-3.5-2.5-6-2.5H17c-2.2 0-4-1.8-4-4V18z" fill="#10B981"/>
+          <path d="M51 18c0-2.2-1.8-4-4-4H37c-2.8 0-5 2.2-5 5v28c1.5-1.8 3.5-2.5 6-2.5h9c2.2 0 4-1.8 4-4V18z" fill="#F4F4F5"/>
+          <rect x="17" y="20" width="10" height="2.6" rx="1.3" fill="#065F46"/>
+          <rect x="17" y="25.5" width="8" height="2.6" rx="1.3" fill="#065F46"/>
+          <rect x="17" y="31" width="9.5" height="2.6" rx="1.3" fill="#065F46"/>
+          <rect x="37" y="20" width="10" height="2.6" rx="1.3" fill="#10B981"/>
+          <rect x="37" y="25.5" width="10" height="2.6" rx="1.3" fill="#18181B"/>
+          <rect x="37" y="31" width="7.5" height="2.6" rx="1.3" fill="#18181B"/>
+          <rect x="37" y="36.5" width="9" height="2.6" rx="1.3" fill="#18181B"/>
+          <path d="M16 49.5h12.5L32 53l3.5-3.5H48" stroke="#10B981" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
         <span>Book Factory Pro</span>
         <span class="version-tag">v1.1.0</span>
       </a>
 
       <nav class="nav-links">
-        <a href="#suite">Suite Explorer</a>
+        <a href="#suite">Tools (19)</a>
         <a href="#workflow">Workflow</a>
-        <a href="#release">Release v1.1.0</a>
-        <a href="#faq">FAQ</a>
+        <a href="#release">v1.1.0</a>
+        <a href="#activation">Activation &amp; FAQ</a>
       </nav>
 
       <div class="nav-actions">
-        <a href="#release" class="btn btn-sm">Changelog</a>
-        <a href="https://github.com/khalidfer/bookfactorypro/releases/latest" class="btn btn-primary btn-sm">Download v1.1.0</a>
+        <a href="https://github.com/bookfactorypro" target="_blank" rel="noopener" class="btn btn-sm">GitHub</a>
+        <a href="https://github.com/bookfactorypro/bookfactorypro/releases/latest" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Download v1.1.0</a>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
+  <!-- Hero -->
   <section class="hero">
     <div class="container">
       <div class="hero-header">
         <div class="hero-meta">
           <span class="status-dot"></span>
-          <span>Windows 10 &amp; 11 (x64) • Native Desktop DTP &amp; Research Suite</span>
+          <span>Windows 10 &amp; 11 (64-bit) • Desktop DTP &amp; Research Application</span>
         </div>
-        <h1>Desktop Publishing &amp; Market Intelligence for <span>Amazon KDP</span></h1>
+        <h1>Desktop Publishing &amp; Market Research for <span>Amazon KDP</span></h1>
         <p class="lead">
-          Research profitable niches across 9 Amazon marketplaces, generate print-ready puzzle and activity interiors, design full-wrap 300 DPI covers, verify trademarks, and export KDP-compliant PDFs in one local desktop application.
+          Analyze 9 Amazon marketplaces, build puzzle and activity interiors, design 300 DPI full-wrap covers, screen trademarks, and export KDP-ready PDFs from one Windows desktop suite.
         </p>
         <div class="hero-cta-group">
-          <a href="https://github.com/khalidfer/bookfactorypro/releases/latest" class="btn btn-primary">
-            Download Book Factory Pro v1.1.0 (.exe)
+          <a href="https://github.com/bookfactorypro/bookfactorypro/releases/latest" target="_blank" rel="noopener" class="btn btn-primary">
+            Download v1.1.0 for Windows (.exe)
           </a>
           <a href="#suite" class="btn">
-            Inspect All 18 Tools
+            Browse All 19 Tools
           </a>
         </div>
         <div class="hero-subnote">
-          Local SQLite &amp; JSON storage • Zero recurring SaaS fees • Print-ready 300 DPI PDF export
+          Local SQLite &amp; JSON storage • 300 DPI PDF/PNG export • Direct Amazon marketplace lookups
         </div>
       </div>
 
-      <!-- Interactive Main Workspace Preview -->
+      <!-- Interactive Workspace Preview -->
       <div class="showcase-window">
         <div class="window-bar">
           <div class="window-title">
@@ -898,529 +953,524 @@
             <span id="hero-window-label">Book Factory Pro — 120-Page Activity Book Workspace (Preflight Passed)</span>
           </div>
           <div class="hero-view-tabs" role="tablist">
-            <button class="hero-tab active" data-src="assets/screenshots/workspace-active.png" data-label="Book Factory Pro — 120-Page Activity Book Workspace (Preflight Passed)" data-caption="Live WYSIWYG page canvas with gutter/bleed guides, 120-page thumbnail navigator, and KDP Print Ready preflight check.">
-              Active Workspace (120p)
+            <button class="hero-tab active" data-src="assets/screenshots/workspace-active.png" data-label="Book Factory Pro — 120-Page Activity Book Workspace (Preflight Passed)" data-caption="120-page WYSIWYG layout canvas with recto/verso gutter guides, page navigator, and KDP Print Ready validation.">
+              Workspace (120p)
             </button>
-            <button class="hero-tab" data-src="assets/screenshots/cover-studio.png" data-label="Cover Studio — Full-Wrap 2D Spread & Spine Calculator" data-caption="Automatic spine width calculation (0.270&quot;), trim/bleed safety guides, and 300 DPI print-ready cover export.">
-              Cover Studio (300 DPI)
+            <button class="hero-tab" data-src="assets/screenshots/cover-studio.png" data-label="Cover Studio — Full-Wrap 2D Spread & Spine Calculator" data-caption="Automatic spine width calculation (0.270&quot;), trim/bleed guides, and 300 DPI print-ready cover export.">
+              Cover Studio
             </button>
-            <button class="hero-tab" data-src="assets/screenshots/niche-research.png" data-label="Niche Research — Live Amazon Market Intelligence" data-caption="Real-time BSR enrichment, KDP penetration share (96%), and Golden Picks opportunity filtering.">
+            <button class="hero-tab" data-src="assets/screenshots/niche-research.png" data-label="Niche Research — Live Amazon Market Intelligence" data-caption="Live BSR enrichment, KDP penetration share (96%), and Golden Picks filtering across 9 marketplaces.">
               Niche Research
             </button>
-            <button class="hero-tab" data-src="assets/screenshots/reverse-asin-spy.png" data-label="Reverse ASIN Spy — Competitor Keyword & Title-Gap Analysis" data-caption="Cross-competitor N-gram extraction, Title Gap detection, byte-size tracking, and competitor brand isolation.">
+            <button class="hero-tab" data-src="assets/screenshots/reverse-asin-spy.png" data-label="Reverse ASIN Spy — Competitor Keyword & Title-Gap Extraction" data-caption="Multi-ASIN N-gram mining, Title Gap tags, byte-size tracking, and competitor brand isolation.">
               Reverse ASIN Spy
             </button>
           </div>
         </div>
 
         <div class="screenshot-stage" onclick="openLightboxFromHero()">
-          <img id="hero-preview-img" src="assets/screenshots/workspace-active.png" alt="Book Factory Pro Main Workspace" />
+          <img id="hero-preview-img" src="assets/screenshots/workspace-active.png" alt="Book Factory Pro Workspace" />
         </div>
 
         <div class="stage-caption">
-          <span id="hero-caption-text">Live WYSIWYG page canvas with gutter/bleed guides, 120-page thumbnail navigator, and KDP Print Ready preflight check.</span>
-          <span class="mono">Click image to inspect full resolution</span>
+          <span id="hero-caption-text">120-page WYSIWYG layout canvas with recto/verso gutter guides, page navigator, and KDP Print Ready validation.</span>
+          <span class="mono">Click image to inspect 1:1</span>
         </div>
       </div>
 
-      <!-- Unified Key Specs Bar -->
+      <!-- Specs Bar -->
       <div class="specs-strip">
         <div class="spec-cell">
-          <div class="spec-label">Interior Templates</div>
-          <div class="spec-value"><span>500+</span> Print Layouts</div>
+          <div class="spec-label">Interior Library</div>
+          <div class="spec-value"><span>500+</span> Print Templates</div>
         </div>
         <div class="spec-cell">
-          <div class="spec-label">Amazon Markets</div>
-          <div class="spec-value"><span>9</span> Live Storefronts</div>
+          <div class="spec-label">Research Markets</div>
+          <div class="spec-value"><span>9</span> Amazon Storefronts</div>
         </div>
         <div class="spec-cell">
-          <div class="spec-label">Royalty Engine</div>
-          <div class="spec-value"><span>14</span> Marketplaces + VAT</div>
+          <div class="spec-label">Royalty Calculator</div>
+          <div class="spec-value"><span>14</span> Markets + VAT</div>
         </div>
         <div class="spec-cell">
-          <div class="spec-label">Export Standard</div>
+          <div class="spec-label">Output Resolution</div>
           <div class="spec-value"><span>300 DPI</span> KDP Print-Ready</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Interactive Suite Explorer -->
+  <!-- Tools Explorer -->
   <section id="suite" class="block">
     <div class="container">
       <div class="section-head">
         <div>
-          <div class="section-kicker">Complete Software Architecture</div>
-          <h2>Explore Every Tool in Book Factory Pro</h2>
+          <div class="section-kicker">Software Modules</div>
+          <h2>All 19 Tools in Book Factory Pro</h2>
         </div>
-        <p>Switch between the DTP Publishing Studio, the 9-Marketplace Research Hub, and the Puzzle &amp; KDP Compliance Utilities. Click any screenshot to inspect full-size.</p>
+        <p>Filter by module category or search by feature. Click any screenshot to view full resolution.</p>
       </div>
 
-      <div class="suite-tabs" role="tablist">
-        <button class="suite-tab-btn active" data-panel="panel-studio">1. DTP Studio &amp; Publishing (5)</button>
-        <button class="suite-tab-btn" data-panel="panel-research">2. Research Hub — 9 Markets (7)</button>
-        <button class="suite-tab-btn" data-panel="panel-generators">3. Generators &amp; KDP Utilities (7)</button>
+      <div class="suite-controls">
+        <div class="suite-tabs" role="tablist">
+          <button class="suite-tab-btn active" data-cat="all">All Tools (19)</button>
+          <button class="suite-tab-btn" data-cat="studio">DTP Studio (5)</button>
+          <button class="suite-tab-btn" data-cat="research">Research Hub (7)</button>
+          <button class="suite-tab-btn" data-cat="generators">Generators &amp; Utilities (7)</button>
+        </div>
+
+        <input type="search" id="tool-filter-input" class="tool-search" placeholder="Filter tools (e.g. cover, sudoku, royalty, FR)..." />
       </div>
 
-      <!-- TAB 1: DTP STUDIO & PUBLISHING -->
-      <div id="panel-studio" class="suite-panel active">
-        <div class="tools-grid">
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/workspace-active.png', 'Multi-Page DTP Workspace & Preflight')">
-              <img src="assets/screenshots/workspace-active.png" alt="Multi-Page DTP Workspace" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Multi-Page DTP Workspace</h3>
-                  <span class="tool-tag">Core Editor</span>
-                </div>
-                <p>Full desktop page layout environment with recto/verso gutter margins, bleed overlays, object inspector, swatch palettes, and instant KDP preflight validation before PDF export.</p>
+      <div class="tools-grid" id="tools-grid">
+        <!-- STUDIO (5) -->
+        <article class="tool-item" data-cat="studio">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/workspace-active.png', 'Multi-Page DTP Workspace & Preflight')">
+            <img src="assets/screenshots/workspace-active.png" alt="Multi-Page DTP Workspace" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Multi-Page DTP Workspace</h3>
+                <span class="tool-tag">DTP Studio</span>
               </div>
-              <div class="tool-specs">
-                <span>Custom Trim Sizes</span>
-                <span>Bleed &amp; Gutter Guides</span>
-                <span>Preflight Check</span>
-              </div>
+              <p>Page layout canvas with recto/verso gutter margins, bleed guides, thumbnail navigator, and KDP preflight checks before PDF export.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>Custom Trim Sizes</span>
+              <span>Bleed &amp; Gutter Guides</span>
+              <span>Preflight Check</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/interior-library.png', 'Interior Templates Library (500+ Layouts)')">
-              <img src="assets/screenshots/interior-library.png" alt="Interior Templates Library" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Interior Templates Library</h3>
-                  <span class="tool-tag">500+ Templates</span>
-                </div>
-                <p>Searchable catalog of journals, logbooks, planners, workbooks, and trackers. Automatically inserts front-matter pages ("This Book Belongs To", Copyright page) and scales to any trim size.</p>
+        <article class="tool-item" data-cat="studio">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/interior-library.png', 'Interior Templates Library (500+ Layouts)')">
+            <img src="assets/screenshots/interior-library.png" alt="Interior Templates Library" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Interior Templates Library</h3>
+                <span class="tool-tag">500+ Templates</span>
               </div>
-              <div class="tool-specs">
-                <span>12+ Niche Categories</span>
-                <span>Auto Front-Matter</span>
-                <span>1-Click Page Count</span>
-              </div>
+              <p>Categorized journals, logbooks, planners, and workbooks with automatic front-matter pages ("This Book Belongs To", Copyright) and custom page counts.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>12+ Categories</span>
+              <span>Auto Front-Matter</span>
+              <span>Trim Auto-Scale</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/cover-studio.png', 'Cover Studio — 2D Full-Wrap & Spine Calculator')">
-              <img src="assets/screenshots/cover-studio.png" alt="Cover Studio" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Cover Studio (Full-Wrap 300 DPI)</h3>
-                  <span class="tool-tag">Cover Design</span>
-                </div>
-                <p>Designs back cover, spine, and front cover on a unified spread canvas. Calculates exact spine width from your active project's page count and paper stock, with live KDP trim/barcode safe zones.</p>
+        <article class="tool-item" data-cat="studio">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/cover-studio.png', 'Cover Studio — Full-Wrap 2D Spread & 300 DPI Export')">
+            <img src="assets/screenshots/cover-studio.png" alt="Cover Studio" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Cover Studio (300 DPI Full-Wrap)</h3>
+                <span class="tool-tag">Cover Design</span>
               </div>
-              <div class="tool-specs">
-                <span>Auto Spine Width</span>
-                <span>KDP Blueprint Guides</span>
-                <span>300 DPI PNG &amp; PDF</span>
-              </div>
+              <p>Builds back cover, spine, and front cover on one spread canvas. Computes exact spine width from page count and paper type with KDP barcode safe zones.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>Auto Spine Width</span>
+              <span>KDP Blueprint Guides</span>
+              <span>300 DPI PNG &amp; PDF</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/marketplace-localizer.png', 'Marketplace Localizer — EU & International Book Translation')">
-              <img src="assets/screenshots/marketplace-localizer.png" alt="Marketplace Localizer" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Marketplace Localizer</h3>
-                  <span class="tool-tag">Multi-Language</span>
-                </div>
-                <p>Translates entire multi-page manuscripts, cover text, and book metadata into French, German, Spanish, or Italian while auto-fitting text bounds to prevent layout overflow.</p>
+        <article class="tool-item" data-cat="studio">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/marketplace-localizer.png', 'Marketplace Localizer — EU Book Translation')">
+            <img src="assets/screenshots/marketplace-localizer.png" alt="Marketplace Localizer" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Marketplace Localizer</h3>
+                <span class="tool-tag">FR / DE / ES / IT</span>
               </div>
-              <div class="tool-specs">
-                <span>Full Manuscript Sync</span>
-                <span>Auto-Fit Text Bounds</span>
-                <span>Batch EU Export</span>
-              </div>
+              <p>Translates multi-page manuscripts, cover spreads, and book metadata into French, German, Spanish, or Italian while auto-fitting text bounds.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>Full Manuscript Sync</span>
+              <span>Auto-Fit Text Bounds</span>
+              <span>Batch EU Export</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/workspace-empty.png', 'Document Setup & Monochrome Swatch System')">
-              <img src="assets/screenshots/workspace-empty.png" alt="Document Setup" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Document Setup &amp; Dual-Edition Sync</h3>
-                  <span class="tool-tag">Print Specs</span>
-                </div>
-                <p>Configure US Letter (8.5" × 11"), 6" × 9", square coloring formats, white or cream paper stock, bleed tolerances, and dual-edition formatting from a single inspector panel.</p>
+        <article class="tool-item" data-cat="studio">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/workspace-empty.png', 'Document Setup & Dual-Edition Sync')">
+            <img src="assets/screenshots/workspace-empty.png" alt="Document Setup" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Document Setup &amp; Dual-Edition Sync</h3>
+                <span class="tool-tag">Print Specs</span>
               </div>
-              <div class="tool-specs">
-                <span>KDP Trim Presets</span>
-                <span>Dual-Edition Sync</span>
-                <span>Page Borders</span>
-              </div>
+              <p>Configure US Letter (8.5" × 11"), 6" × 9", square formats, white or cream paper stock, bleed margins, and dual-edition formatting.</p>
             </div>
-          </article>
-        </div>
-      </div>
+            <div class="tool-specs">
+              <span>KDP Trim Presets</span>
+              <span>Dual-Edition Sync</span>
+              <span>Page Borders</span>
+            </div>
+          </div>
+        </article>
 
-      <!-- TAB 2: RESEARCH HUB -->
-      <div id="panel-research" class="suite-panel">
-        <div class="tools-grid">
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/niche-research.png', 'Niche Research — Live Amazon Market Intelligence')">
-              <img src="assets/screenshots/niche-research.png" alt="Niche Research" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Niche Research</h3>
-                  <span class="tool-tag">9 Marketplaces</span>
-                </div>
-                <p>Analyzes live Amazon book search results, BSR rankings, estimated monthly sales, independent KDP penetration share, and Golden Picks (low reviews + high demand) across US, UK, DE, FR, ES, IT, CA, AU, and JP.</p>
+        <!-- RESEARCH HUB (7) -->
+        <article class="tool-item" data-cat="research">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/niche-research.png', 'Niche Research — 9 Amazon Marketplaces')">
+            <img src="assets/screenshots/niche-research.png" alt="Niche Research" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Niche Research</h3>
+                <span class="tool-tag">9 Marketplaces</span>
               </div>
-              <div class="tool-specs">
-                <span>KDP Share %</span>
-                <span>Golden Picks Counter</span>
-                <span>Sub-Niche Modifiers</span>
-              </div>
+              <p>Inspects live Amazon search results, BSR ranks, monthly sales estimates, KDP share percentage, and Golden Picks across US, UK, DE, FR, ES, IT, CA, AU, and JP.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>KDP Share %</span>
+              <span>Golden Picks Count</span>
+              <span>Localized Modifiers</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/reverse-asin-spy.png', 'Reverse ASIN Spy — Competitor Keyword Extraction')">
-              <img src="assets/screenshots/reverse-asin-spy.png" alt="Reverse ASIN Spy" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Reverse ASIN Spy</h3>
-                  <span class="tool-tag">Competitor Intel</span>
-                </div>
-                <p>Extracts high-converting 2–4 word phrases from top-selling competitor titles, subtitles, and descriptions. Flags Title Gaps, verifies buyer search demand, and blocks competitor brand names automatically.</p>
+        <article class="tool-item" data-cat="research">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/reverse-asin-spy.png', 'Reverse ASIN Spy — Competitor Phrase Extraction')">
+            <img src="assets/screenshots/reverse-asin-spy.png" alt="Reverse ASIN Spy" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Reverse ASIN Spy</h3>
+                <span class="tool-tag">Competitor Intel</span>
               </div>
-              <div class="tool-specs">
-                <span>Title Gap Detection</span>
-                <span>Brand/Title Guard</span>
-                <span>1-Click 249B Backend</span>
-              </div>
+              <p>Extracts 2–4 word phrases from up to 5 competitor books, highlights Title Gaps, checks buyer search demand, and filters out competitor brand names.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>Title Gap Tags</span>
+              <span>Brand/Title Guard</span>
+              <span>249-Byte Backend Copy</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/keyword-search.png', 'Keyword Search & 7 Backend KDP Slots Packer')">
-              <img src="assets/screenshots/keyword-search.png" alt="Keyword Search" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Keyword Search &amp; 7 Backend Slots</h3>
-                  <span class="tool-tag">SEO &amp; Indexing</span>
-                </div>
-                <p>Parallel A–Z Amazon autocomplete expansion with live competition scoring, trademark risk screening, and an automated 7-slot backend keyword packer with live 50-byte counters.</p>
+        <article class="tool-item" data-cat="research">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/keyword-search.png', 'Keyword Search & 7 Backend KDP Slots')">
+            <img src="assets/screenshots/keyword-search.png" alt="Keyword Search" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Keyword Search &amp; 7 Backend Slots</h3>
+                <span class="tool-tag">KDP SEO</span>
               </div>
-              <div class="tool-specs">
-                <span>Parallel A–Z Mining</span>
-                <span>Live 50-Byte Counters</span>
-                <span>Saved Keyword Vault</span>
-              </div>
+              <p>Expands Amazon autocomplete A–Z suggestions with competition metrics, trademark screening, and an automated 7-slot packer with live 50-byte counters.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>A–Z Expansion</span>
+              <span>Live 50-Byte Limits</span>
+              <span>Saved Keyword Vault</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/calendar-niches.png', 'Calendar Niches — 12-Month Multi-Market Seasonal Planner')">
-              <img src="assets/screenshots/calendar-niches.png" alt="Calendar Niches" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Calendar Niches (Multi-Market)</h3>
-                  <span class="tool-tag">86+ Events</span>
-                </div>
-                <p>12-month publishing calendar featuring native-language seasonal events and niche ideas for US, UK, FR, DE, ES, IT, CA, AU, and JP, complete with publishing window countdowns and coverage tracking.</p>
+        <article class="tool-item" data-cat="research">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/calendar-niches.png', 'Calendar Niches — 12-Month Multi-Market Planner')">
+            <img src="assets/screenshots/calendar-niches.png" alt="Calendar Niches" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Calendar Niches</h3>
+                <span class="tool-tag">86+ Events</span>
               </div>
-              <div class="tool-specs">
-                <span>Native FR/DE/ES/IT/JP</span>
-                <span>Prime Window Alerts</span>
-                <span>Coverage Tracker</span>
-              </div>
+              <p>12-month seasonal planner with native-language events and niche ideas for US, UK, FR, DE, ES, IT, CA, AU, and JP, plus publishing window countdowns.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>FR / DE / ES / IT / JP</span>
+              <span>Prime Window Alerts</span>
+              <span>Custom Events</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/author-tracker.png', 'Author Tracker — Pen Name & Series Intelligence')">
-              <img src="assets/screenshots/author-tracker.png" alt="Author Tracker" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Author Tracker</h3>
-                  <span class="tool-tag">Portfolio Spy</span>
-                </div>
-                <p>Tracks competitor pen names, estimates total monthly portfolio revenue, detects dominant book series, calculates publishing velocity, and sends an author's top 5 books straight to Reverse ASIN Spy.</p>
+        <article class="tool-item" data-cat="research">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/author-tracker.png', 'Author Tracker — Pen Name & Series Analysis')">
+            <img src="assets/screenshots/author-tracker.png" alt="Author Tracker" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Author Tracker</h3>
+                <span class="tool-tag">Catalog Tracking</span>
               </div>
-              <div class="tool-specs">
-                <span>Portfolio Est. Revenue</span>
-                <span>Top Series Breakdown</span>
-                <span>Spy Top 5 Books</span>
-              </div>
+              <p>Monitors competitor pen names, estimates monthly catalog volume, identifies top-performing book series, and sends top 5 titles to Reverse ASIN Spy.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>Top Series Breakdown</span>
+              <span>Publishing Velocity</span>
+              <span>Spy Top 5 Books</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/asin-tracker.png', 'ASIN Tracker — BSR History & Price-to-Royalty Simulator')">
-              <img src="assets/screenshots/asin-tracker.png" alt="ASIN Tracker" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>ASIN Tracker</h3>
-                  <span class="tool-tag">Rank Monitoring</span>
-                </div>
-                <p>Monitors daily BSR movements, sub-category ranks, price changes, and review growth over time with dual-axis performance charts and an interactive break-even ACoS royalty simulator.</p>
+        <article class="tool-item" data-cat="research">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/asin-tracker.png', 'ASIN Tracker — Historical BSR & Royalty Simulator')">
+            <img src="assets/screenshots/asin-tracker.png" alt="ASIN Tracker" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>ASIN Tracker</h3>
+                <span class="tool-tag">Rank History</span>
               </div>
-              <div class="tool-specs">
-                <span>Historical BSR Curve</span>
-                <span>Sub-Category Ranks</span>
-                <span>Break-Even ACoS %</span>
-              </div>
+              <p>Records daily BSR snapshots, sub-category ranks, and price changes on dual-axis charts alongside a break-even ACoS and net royalty simulator.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>BSR History Curve</span>
+              <span>Sub-Category Ranks</span>
+              <span>Break-Even ACoS %</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/book-archive.png', 'Book Archive — Newly Published KDP Breakout Radar')">
-              <img src="assets/screenshots/book-archive.png" alt="Book Archive" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Book Archive</h3>
-                  <span class="tool-tag">Breakout Radar</span>
-                </div>
-                <p>Scans recently published KDP books by date window (Last 7 Days, Last 30 Days) and isolates Breakout releases achieving fast BSR traction immediately after launch.</p>
+        <article class="tool-item" data-cat="research">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/book-archive.png', 'Book Archive — Recent KDP Releases & Breakouts')">
+            <img src="assets/screenshots/book-archive.png" alt="Book Archive" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Book Archive</h3>
+                <span class="tool-tag">New Releases</span>
               </div>
-              <div class="tool-specs">
-                <span>Breakout Filter (&lt;#150k)</span>
-                <span>Daily Saturation Rate</span>
-                <span>Release Inspector</span>
-              </div>
+              <p>Fetches recently published KDP books by date range (Last 7 Days, Last 30 Days) and filters Breakout titles gaining fast BSR traction after release.</p>
             </div>
-          </article>
-        </div>
-      </div>
+            <div class="tool-specs">
+              <span>Breakout Filter (&lt;#150k)</span>
+              <span>Daily Velocity Rate</span>
+              <span>Release Inspector</span>
+            </div>
+          </div>
+        </article>
 
-      <!-- TAB 3: GENERATORS & UTILITIES -->
-      <div id="panel-generators" class="suite-panel">
-        <div class="tools-grid">
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/sudoku-generator.png', 'Sudoku Generator — Multi-Difficulty Puzzle & Answer Key Engine')">
-              <img src="assets/screenshots/sudoku-generator.png" alt="Sudoku Generator" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Sudoku Generator</h3>
-                  <span class="tool-tag">Puzzle Engine</span>
-                </div>
-                <p>Generates unique rotational-symmetry Sudoku puzzles across 4 difficulty tiers (Easy to Expert), 1 to 6 puzzles per page, with automatic formatted solution pages appended to your book.</p>
+        <!-- GENERATORS & UTILITIES (7) -->
+        <article class="tool-item" data-cat="generators">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/sudoku-generator.png', 'Sudoku Generator — 4 Difficulty Levels & Answer Keys')">
+            <img src="assets/screenshots/sudoku-generator.png" alt="Sudoku Generator" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Sudoku Generator</h3>
+                <span class="tool-tag">Puzzle Generator</span>
               </div>
-              <div class="tool-specs">
-                <span>1–6 Grids / Page</span>
-                <span>Auto Answer Keys</span>
-                <span>Live WYSIWYG Preview</span>
-              </div>
+              <p>Creates rotational-symmetry 9×9 Sudoku grids across 4 difficulty levels (1 to 6 puzzles per page) and appends formatted solution keys automatically.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>1–6 Grids / Page</span>
+              <span>Auto Answer Keys</span>
+              <span>Live Page Preview</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/mazes-generator.png', 'Mazes Generator — Recursive Backtracker Puzzle Engine')">
-              <img src="assets/screenshots/mazes-generator.png" alt="Mazes Generator" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Mazes Generator</h3>
-                  <span class="tool-tag">Puzzle Engine</span>
-                </div>
-                <p>Creates crisp vector mazes with adjustable complexity, customizable headers, and matching solution keys ready for kids activity books or adult puzzle collections.</p>
+        <article class="tool-item" data-cat="generators">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/mazes-generator.png', 'Mazes Generator — Recursive Backtracker Engine')">
+            <img src="assets/screenshots/mazes-generator.png" alt="Mazes Generator" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Mazes Generator</h3>
+                <span class="tool-tag">Puzzle Generator</span>
               </div>
-              <div class="tool-specs">
-                <span>4 Difficulty Levels</span>
-                <span>Vector Maze Paths</span>
-                <span>1-Click Append to Book</span>
-              </div>
+              <p>Generates vector mazes with adjustable complexity, custom page headers, and matching solution pages ready to append directly into your book.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>4 Difficulty Levels</span>
+              <span>Vector Maze Paths</span>
+              <span>1-Click Book Append</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/math-worksheets.png', 'Math Worksheets Generator — Drill Grids & Practice Sheets')">
-              <img src="assets/screenshots/math-worksheets.png" alt="Math Worksheets Generator" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Math Worksheets Generator</h3>
-                  <span class="tool-tag">Educational</span>
-                </div>
-                <p>Builds structured addition, subtraction, multiplication, and division drill sheets with customizable problem counts, student name/score headers, and complete answer keys.</p>
+        <article class="tool-item" data-cat="generators">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/math-worksheets.png', 'Math Worksheets Generator — Arithmetic Drill Grids')">
+            <img src="assets/screenshots/math-worksheets.png" alt="Math Worksheets Generator" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Math Worksheets Generator</h3>
+                <span class="tool-tag">Workbooks</span>
               </div>
-              <div class="tool-specs">
-                <span>Times Tables 1–12</span>
-                <span>Name &amp; Score Headers</span>
-                <span>KDP Trim Compliant</span>
-              </div>
+              <p>Generates arithmetic practice sheets (addition, subtraction, multiplication, division) with student name/score headers and complete answer keys.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>Times Tables 1–12</span>
+              <span>Name &amp; Score Headers</span>
+              <span>KDP Margin Safe</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/royalty-calculator.png', 'Royalty & Print Cost Calculator — 14 Amazon Marketplaces')">
-              <img src="assets/screenshots/royalty-calculator.png" alt="Royalty & Print Cost Calculator" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Royalty &amp; Print Cost Calculator</h3>
-                  <span class="tool-tag">14 Markets + VAT</span>
-                </div>
-                <p>Calculates exact KDP printing costs, minimum list prices, net author royalties, and local VAT across 14 global Amazon marketplaces, and applies optimal pricing directly to your book.</p>
+        <article class="tool-item" data-cat="generators">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/royalty-calculator.png', 'Royalty & Print Cost Calculator — 14 Marketplaces')">
+            <img src="assets/screenshots/royalty-calculator.png" alt="Royalty & Print Cost Calculator" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Royalty &amp; Print Cost Calculator</h3>
+                <span class="tool-tag">14 Markets + VAT</span>
               </div>
-              <div class="tool-specs">
-                <span>Regular &amp; Large Trim</span>
-                <span>Target Profit Solver</span>
-                <span>Psychological .99 Pricing</span>
-              </div>
+              <p>Calculates KDP print cost, minimum list price, net royalty, and local VAT across 14 Amazon marketplaces, and applies pricing directly to your book.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>Regular &amp; Large Trim</span>
+              <span>Target Profit Solver</span>
+              <span>.99 Charm Pricing</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/trademark-check.png', 'Trademark & Copyright Check — Local DB + Live USPTO')">
-              <img src="assets/screenshots/trademark-check.png" alt="Trademark & Copyright Check" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Trademark &amp; Copyright Check</h3>
-                  <span class="tool-tag">Account Safety</span>
-                </div>
-                <p>Screens book titles, subtitles, pen names, backend keywords, and interior quotes against a local KDP trademark blocklist and live USPTO / Amazon brand records with 1-click safe replacements.</p>
+        <article class="tool-item" data-cat="generators">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/trademark-check.png', 'Trademark & Copyright Check — Local Blocklist + USPTO')">
+            <img src="assets/screenshots/trademark-check.png" alt="Trademark & Copyright Check" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Trademark &amp; Copyright Check</h3>
+                <span class="tool-tag">Compliance</span>
               </div>
-              <div class="tool-specs">
-                <span>Whole-Word Matching</span>
-                <span>Live USPTO &amp; Web Check</span>
-                <span>Custom Blocklist</span>
-              </div>
+              <p>Checks titles, subtitles, pen names, backend keywords, and quotes against a local KDP trademark database and live USPTO / Amazon brand records.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>Whole-Word Matching</span>
+              <span>Live USPTO Search</span>
+              <span>Custom Blocklist</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/category-finder.png', 'Category Finder — Amazon Browse Node & Placement Picker')">
-              <img src="assets/screenshots/category-finder.png" alt="Category Finder" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>Category Finder</h3>
-                  <span class="tool-tag">Placement</span>
-                </div>
-                <p>Searches full Amazon category hierarchies, recommends 3 high-relevance leaf categories via Smart Pick, and exports clean category paths for KDP setup.</p>
+        <article class="tool-item" data-cat="generators">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/category-finder.png', 'Category Finder — Amazon Browse Node Picker')">
+            <img src="assets/screenshots/category-finder.png" alt="Category Finder" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>Category Finder</h3>
+                <span class="tool-tag">Categories</span>
               </div>
-              <div class="tool-specs">
-                <span>Full Category Paths</span>
-                <span>Smart Pick 3</span>
-                <span>Active Book Sync</span>
-              </div>
+              <p>Searches Amazon category hierarchies, selects 3 relevant leaf categories via Smart Pick, and exports clean category paths for KDP publishing.</p>
             </div>
-          </article>
+            <div class="tool-specs">
+              <span>Full Category Paths</span>
+              <span>Smart Pick 3</span>
+              <span>Active Book Sync</span>
+            </div>
+          </div>
+        </article>
 
-          <article class="tool-item">
-            <div class="tool-shot" onclick="openLightbox('assets/screenshots/listing-assistant.png', 'KDP Listing Assistant — Titles, Subtitles & HTML Descriptions')">
-              <img src="assets/screenshots/listing-assistant.png" alt="KDP Listing Assistant" loading="lazy" />
-              <span class="zoom-hint">Inspect 1:1</span>
-            </div>
-            <div class="tool-body">
-              <div>
-                <div class="tool-top">
-                  <h3>KDP Listing Assistant</h3>
-                  <span class="tool-tag">Metadata</span>
-                </div>
-                <p>Connects with your own API key (Groq / OpenAI-compatible) to draft KDP-compliant titles, subtitles, formatted HTML book descriptions, and series positioning from your research keywords.</p>
+        <article class="tool-item" data-cat="generators">
+          <div class="tool-shot" onclick="openLightbox('assets/screenshots/listing-assistant.png', 'KDP Listing Assistant — Metadata & HTML Description')">
+            <img src="assets/screenshots/listing-assistant.png" alt="KDP Listing Assistant" loading="lazy" />
+            <span class="zoom-hint">Inspect 1:1</span>
+          </div>
+          <div class="tool-body">
+            <div>
+              <div class="tool-top">
+                <h3>KDP Listing Assistant</h3>
+                <span class="tool-tag">Metadata</span>
               </div>
-              <div class="tool-specs">
-                <span>Bring Your Own Key</span>
-                <span>HTML Description</span>
-                <span>Series Positioning</span>
-              </div>
+              <p>Uses your own API key (Groq / OpenAI-compatible) to format KDP titles, subtitles, HTML product descriptions, and series volume positioning.</p>
             </div>
-          </article>
-        </div>
+            <div class="tool-specs">
+              <span>Bring Your Own Key</span>
+              <span>HTML Description</span>
+              <span>Series Positioning</span>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- 4-Step Workflow -->
+  <!-- Workflow -->
   <section id="workflow" class="block">
     <div class="container">
       <div class="section-head">
         <div>
-          <div class="section-kicker">End-to-End Production</div>
-          <h2>From Niche Discovery to Print-Ready PDF</h2>
+          <div class="section-kicker">Production Pipeline</div>
+          <h2>4-Step Publishing Workflow</h2>
         </div>
-        <p>Every tool shares session memory and passes book specs directly to the next stage without manual copy-pasting.</p>
+        <p>Modules share project dimensions, page counts, and keyword lists directly without manual re-entry.</p>
       </div>
 
       <div class="workflow-grid">
         <div class="step-cell">
-          <div class="step-num">01 / VALIDATE</div>
-          <h4>Find Low-Competition Niches</h4>
-          <p>Check seasonal demand in Calendar Niches, verify KDP penetration in Niche Research, and extract buyer phrases with Reverse ASIN Spy.</p>
+          <div class="step-num">01 / RESEARCH</div>
+          <h4>Validate Niche &amp; Keywords</h4>
+          <p>Check seasonal demand in Calendar Niches, verify KDP share in Niche Research, and pull buyer phrases via Reverse ASIN Spy.</p>
         </div>
         <div class="step-cell">
-          <div class="step-num">02 / GENERATE</div>
-          <h4>Build Interiors &amp; Puzzles</h4>
-          <p>Combine 500+ interior templates with custom Sudoku, Maze, or Math generators, complete with automatic answer keys and front matter.</p>
+          <div class="step-num">02 / BUILD</div>
+          <h4>Generate Interiors</h4>
+          <p>Combine 500+ interior layouts with Sudoku, Maze, or Math generators, complete with front-matter pages and answer keys.</p>
         </div>
         <div class="step-cell">
-          <div class="step-num">03 / DESIGN &amp; LOCALIZE</div>
+          <div class="step-num">03 / COVER &amp; LOCALIZE</div>
           <h4>Wrap Cover &amp; Translate</h4>
-          <p>Design a 300 DPI full-wrap cover synced to your exact spine width, then localize the interior and cover for FR, DE, ES, or IT markets.</p>
+          <p>Design a 300 DPI cover matched to your exact spine width, then localize the book for FR, DE, ES, or IT storefronts.</p>
         </div>
         <div class="step-cell">
           <div class="step-num">04 / VERIFY &amp; EXPORT</div>
-          <h4>Screen Trademarks &amp; Export</h4>
-          <p>Run Trademark &amp; Copyright verification, simulate royalties across 14 marketplaces, pass Preflight checks, and export print-ready PDFs.</p>
+          <h4>Check Compliance &amp; Export</h4>
+          <p>Screen trademarks, simulate royalties across 14 marketplaces, run Preflight validation, and export print-ready PDFs.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Release Notes & System Specs -->
+  <!-- Release Notes & Specs -->
   <section id="release" class="block">
     <div class="container">
       <div class="section-head">
         <div>
-          <div class="section-kicker">Release Notes &amp; Specifications</div>
-          <h2>What’s New in Book Factory Pro v1.1.0</h2>
+          <div class="section-kicker">Release &amp; System Info</div>
+          <h2>Book Factory Pro v1.1.0</h2>
         </div>
       </div>
 
@@ -1428,15 +1478,15 @@
         <div class="panel-box">
           <h3>
             <span>Changelog — v1.1.0</span>
-            <span class="version-tag">Latest Build</span>
+            <span class="version-tag">Current Release</span>
           </h3>
           <ul class="changelog-list">
-            <li><strong>Official Rebrand to Book Factory Pro:</strong> Updated application identity, Obsidian &amp; Emerald desktop icon, and in-place Windows installer.</li>
-            <li><strong>9-Marketplace International Engine:</strong> Full localized scraping, currency parsing (€, £, ¥, $), and autocomplete support across US, UK, DE, FR, ES, IT, CA, AU, and JP.</li>
-            <li><strong>86-Event Native-Language Calendar:</strong> Added authentic seasonal events and niche suggestions in French, German, Spanish, Italian, Japanese, and English.</li>
-            <li><strong>Expanded Trademark &amp; Live USPTO Check:</strong> Added KDP/Class 16 brand blocklist, whole-word boundary matching, and live USPTO verification.</li>
-            <li><strong>Persistent Session Cache &amp; Universal Search History:</strong> Tools automatically restore your last analyzed session on startup and remember recent searches per module.</li>
-            <li><strong>Refined DTP Workstation Interface:</strong> Unified KPI strips, flattened hairline panels, high-contrast emerald text selection, and faster parallel scraping.</li>
+            <li><strong>Book Factory Pro Rebrand:</strong> Updated desktop icon, application title, and in-place Windows installer.</li>
+            <li><strong>9-Marketplace Support:</strong> Localized HTML parsing, currency formatting (€, £, ¥, $), and autocomplete across US, UK, DE, FR, ES, IT, CA, AU, and JP.</li>
+            <li><strong>86-Event Multi-Market Calendar:</strong> Native-language seasonal events and niche lists for French, German, Spanish, Italian, Japanese, and English markets.</li>
+            <li><strong>Trademark &amp; Live USPTO Check:</strong> Added KDP/Class 16 brand blocklist, whole-word matching, and live USPTO verification.</li>
+            <li><strong>Session Persistence &amp; Search History:</strong> Automatically restores the last analyzed dataset per module on startup.</li>
+            <li><strong>DTP Workstation Polish:</strong> Unified KPI bars, hairline dividers, high-contrast text selection, and parallel scraping.</li>
           </ul>
         </div>
 
@@ -1445,32 +1495,32 @@
           <table class="kv-table">
             <tbody>
               <tr>
-                <td>Operating System</td>
-                <td>Windows 10 / Windows 11 (64-bit)</td>
+                <td>Platform</td>
+                <td>Windows 10 / Windows 11 (x64)</td>
               </tr>
               <tr>
-                <td>Architecture</td>
-                <td>Native Desktop Executable (.exe)</td>
+                <td>Installer</td>
+                <td>BookFactoryPro_Setup_v1.1.0.exe</td>
               </tr>
               <tr>
-                <td>Data &amp; Cache Storage</td>
-                <td>100% Local (SQLite &amp; JSON)</td>
+                <td>Local Storage</td>
+                <td>SQLite &amp; JSON (~/.book_factory_pro)</td>
               </tr>
               <tr>
-                <td>Interior &amp; Cover Export</td>
-                <td>300 DPI Print-Ready PDF &amp; PNG</td>
+                <td>Print Export</td>
+                <td>300 DPI PDF &amp; PNG (Bleed-Ready)</td>
               </tr>
               <tr>
-                <td>Supported Research Markets</td>
+                <td>Research Markets</td>
                 <td>US, UK, DE, FR, ES, IT, CA, AU, JP</td>
               </tr>
               <tr>
-                <td>Royalty Calculator Markets</td>
+                <td>Royalty Markets</td>
                 <td>14 Global Amazon Storefronts</td>
               </tr>
               <tr>
-                <td>AI Listing &amp; Translation</td>
-                <td>Optional BYOK (Groq / OpenAI API)</td>
+                <td>Optional AI Features</td>
+                <td>BYOK (Groq / OpenAI-compatible)</td>
               </tr>
             </tbody>
           </table>
@@ -1479,54 +1529,84 @@
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section id="faq" class="block">
+  <!-- Activation & FAQ -->
+  <section id="activation" class="block">
     <div class="container">
       <div class="section-head">
         <div>
-          <div class="section-kicker">Questions &amp; Answers</div>
-          <h2>Frequently Asked Questions</h2>
+          <div class="section-kicker">Licensing &amp; Support</div>
+          <h2>Activation &amp; Frequently Asked Questions</h2>
         </div>
       </div>
 
       <div class="faq-list">
         <details class="faq-item" open>
-          <summary>Does Book Factory Pro run locally on my PC without cloud subscriptions?</summary>
-          <p>Yes. All DTP layout tools, puzzle generators, interior templates, royalty calculators, session caches, and trademark databases run locally on your Windows PC. Live Amazon market lookups connect directly from your machine with zero intermediary servers.</p>
+          <summary>How does license activation work?</summary>
+          <p>Launch Book Factory Pro to open the activation dialog displaying your unique <strong>Hardware ID (HWID)</strong>. Enter your name, email, or order ID and click <strong>Send Request</strong>, or click <strong>Activate Online</strong> once your license is issued. You can inspect your license status, expiration date, or click <strong>Deactivate License</strong> anytime inside <em>License &amp; Activation</em> to move your license to another Windows PC.</p>
         </details>
 
         <details class="faq-item">
-          <summary>How do I upgrade from v1.0.0 to v1.1.0 without losing my saved books or settings?</summary>
-          <p>Download and run <code>BookFactoryPro_Setup_v1.1.0.exe</code>. It uses the same application ID to upgrade your existing installation in place while preserving all saved favorites, tracked authors, ASIN history, and custom calendar events.</p>
+          <summary>How do I upgrade from v1.0.0 to v1.1.0?</summary>
+          <p>Run <code>BookFactoryPro_Setup_v1.1.0.exe</code> directly over your existing installation. It upgrades the application in place while keeping your saved favorites, tracked authors, ASIN history, and custom calendar events intact.</p>
         </details>
 
         <details class="faq-item">
-          <summary>Are exported interior and cover PDFs compliant with Amazon KDP print specifications?</summary>
-          <p>Yes. Cover Studio automatically calculates spine width based on your exact page count and paper type, enforces 0.125" bleed margins, and exports at 300 DPI. The built-in Preflight checker verifies page dimensions and margins before export.</p>
+          <summary>Are exported PDFs ready for Amazon KDP print upload?</summary>
+          <p>Yes. Cover Studio computes exact spine width from your page count and paper stock, enforces 0.125" bleed margins, and exports at 300 DPI. The Preflight checker verifies dimensions and margins before exporting interior PDFs.</p>
         </details>
 
         <details class="faq-item">
-          <summary>Do I need an API key to use the software?</summary>
-          <p>No API key is required for the DTP workspace, puzzle generators, cover studio, royalty calculator, trademark check, or any of the 8 Amazon research tools. An optional API key (such as Groq's free tier) is only needed if you use the AI Listing Assistant or automated manuscript translation.</p>
+          <summary>Is an API key required to run the research or DTP tools?</summary>
+          <p>No. The DTP editor, 500+ interior templates, puzzle generators, Cover Studio, Royalty Calculator, Trademark Check, and all 8 Amazon research tools work without any API key. An optional API key (such as Groq) is only used if you enable KDP Listing Assistant or automated manuscript translation.</p>
         </details>
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
+  <!-- Footer & Official Channels -->
   <footer>
-    <div class="container footer-inner">
-      <div>Book Factory Pro v1.1.0 — Built by <strong style="color: var(--text-secondary);">Khalid Fer (kfdev)</strong></div>
-      <div class="footer-links">
-        <a href="https://github.com/khalidfer/bookfactorypro">GitHub Repository</a>
-        <a href="https://github.com/khalidfer/bookfactorypro/releases">Releases</a>
-        <a href="https://khalidfer.com">khalidfer.com</a>
+    <div class="container">
+      <div class="social-grid">
+        <a href="https://github.com/bookfactorypro" target="_blank" rel="noopener" class="social-card">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          <span>GitHub</span>
+        </a>
+
+        <a href="https://www.youtube.com/@BOOKFACTORYPRO" target="_blank" rel="noopener" class="social-card">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          <span>YouTube</span>
+        </a>
+
+        <a href="https://x.com/bookfactorypro" target="_blank" rel="noopener" class="social-card">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          <span>X (Twitter)</span>
+        </a>
+
+        <a href="https://www.instagram.com/bookfactorypro" target="_blank" rel="noopener" class="social-card">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          <span>Instagram</span>
+        </a>
+
+        <a href="https://www.pinterest.com/bookfactorypro" target="_blank" rel="noopener" class="social-card">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg>
+          <span>Pinterest</span>
+        </a>
+
+        <a href="https://www.reddit.com/user/bookfactorypro" target="_blank" rel="noopener" class="social-card">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg>
+          <span>Reddit</span>
+        </a>
+      </div>
+
+      <div class="footer-inner">
+        <div>&copy; 2026 Book Factory Pro. All rights reserved.</div>
+        <div class="mono" style="font-size: 12px;">v1.1.0 • Windows Desktop Publishing Suite</div>
       </div>
     </div>
   </footer>
 
-  <!-- Full-Resolution Lightbox Modal -->
-  <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
     <div class="lightbox-content" onclick="event.stopPropagation()">
       <div class="lightbox-bar">
         <span id="lightbox-title" class="mono">Screenshot Preview</span>
@@ -1539,7 +1619,7 @@
   </div>
 
   <script>
-    // Hero Screenshot Switcher
+    // Hero Preview Switcher
     const heroTabs = document.querySelectorAll('.hero-tab');
     const heroImg = document.getElementById('hero-preview-img');
     const heroLabel = document.getElementById('hero-window-label');
@@ -1555,18 +1635,31 @@
       });
     });
 
-    // Suite Category Tabs
+    // Category Tabs + Live Text Search Filter
     const suiteBtns = document.querySelectorAll('.suite-tab-btn');
-    const suitePanels = document.querySelectorAll('.suite-panel');
+    const toolItems = document.querySelectorAll('.tool-item');
+    const toolSearch = document.getElementById('tool-filter-input');
+    let activeCategory = 'all';
+
+    function filterTools() {
+      const query = toolSearch.value.trim().toLowerCase();
+      toolItems.forEach(item => {
+        const matchesCat = activeCategory === 'all' || item.dataset.cat === activeCategory;
+        const matchesText = !query || item.textContent.toLowerCase().includes(query);
+        item.classList.toggle('hidden', !(matchesCat && matchesText));
+      });
+    }
 
     suiteBtns.forEach(btn => {
       btn.addEventListener('click', () => {
         suiteBtns.forEach(b => b.classList.remove('active'));
-        suitePanels.forEach(p => p.classList.remove('active'));
         btn.classList.add('active');
-        document.getElementById(btn.dataset.panel).classList.add('active');
+        activeCategory = btn.dataset.cat;
+        filterTools();
       });
     });
+
+    toolSearch.addEventListener('input', filterTools);
 
     // Lightbox Viewer
     const lightbox = document.getElementById('lightbox');
