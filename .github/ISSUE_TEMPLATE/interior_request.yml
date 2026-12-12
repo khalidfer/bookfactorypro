@@ -1,0 +1,43 @@
+name: Interior Template or Feature Request
+description: Request a new KDP interior template, generator, or workflow improvement.
+title: "[Request]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Request Type
+      options:
+        - New Interior Template (.bfpi)
+        - New Generator / Studio Tool
+        - Research Hub / Chrome Extension Feature
+        - KDP Export / Preflight Improvement
+    validations:
+      required: true
+
+  - type: input
+    id: niche
+    attributes:
+      label: Niche or Book Type
+      placeholder: "e.g., Budget Tracker, Gardening Logbook, Kids Activity"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: trim
+    attributes:
+      label: Primary Trim Size
+      options:
+        - 8.5" x 11.0" (US Letter)
+        - 6.0" x 9.0" (US Trade)
+        - 8.5" x 8.5" (Square)
+        - 5.5" x 8.5"
+        - Other (specify below)
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Required Sections, Columns, or Behavior
+      description: Describe the exact fields, columns, or layout you need so it is practical for real KDP buyers.
+    validations:
+      required: true
