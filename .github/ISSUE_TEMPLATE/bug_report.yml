@@ -1,0 +1,49 @@
+name: Bug Report
+description: Report a bug in the Windows desktop app or Chrome extension.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Windows Desktop App (Microsoft Store)
+        - Windows Desktop App (GitHub Installer)
+        - Chrome Companion Extension
+        - Desktop-Extension Bridge (127.0.0.1:48921)
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: App / Extension Version
+      placeholder: "e.g., Desktop v1.1.1 / Extension v1.1.3"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly and include exact error messages if any.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open...
+        2. Click...
+        3. Observe...
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or Trim Size Details
+      description: Drag and drop screenshots here, and mention the trim size (e.g., 6x9, 8.5x11) if it is a layout issue.
